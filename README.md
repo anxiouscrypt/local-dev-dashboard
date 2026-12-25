@@ -6,9 +6,9 @@ A local dashboard for monitoring development services, health checks, ports, res
 
 Multi-service development environments make it easy to lose track of which local services are running, which ports they use, and what failed. This dashboard makes that environment state visible.
 
-## Demo
 
-Screenshot placeholder: `docs/screenshots/local-dev-dashboard.png`
+
+
 
 ## Features
 
